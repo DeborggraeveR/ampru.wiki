@@ -13,3 +13,8 @@ Creating Arduino custom message
 `$ source install/setup.bash`  
 `$ rm -rf ~/sketchbook/libraries/ros_lib`  
 `$ rosrun rosserial_client make_libraries ~/sketchbook/libraries`  
+
+Running the serial node  
+`$ source install/setup.bash`  
+`$ rosrun rosserial_python serial_node.py /dev/ttyUSB0 _baud:=57600`  
+*if we do not source the install, the serial node seem to fail to use the custom message!*
