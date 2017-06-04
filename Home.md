@@ -18,3 +18,10 @@ Running the serial node
 `$ source install/setup.bash`  
 `$ rosrun rosserial_python serial_node.py /dev/ttyUSB0 _baud:=57600`  
 *if we do not source the install, the serial node seem to fail to use the custom message!*
+
+Testing the wheel base (v1)  
+tty1: `roscore`  
+tty2: `source devel/setup.bash`  
+tty2: `roslaunch ampru_base base.launch`  
+tty3: `source devel/setup.bash`  
+tty3: `roslaunch ampru_control teleop.launch`  
